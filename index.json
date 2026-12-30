@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:42:41.764Z",
+  "updatedAt": "2026-12-30T11:54:35.093Z",
   "plugins": [
     {
       "id": "hello-view",
@@ -52,5 +52,6 @@
       "source": "https://github.com/legeling/awesome-codex-pet/tree/14a05d3e525cd5ee0fc70ada5db524829959114a/pets/diandian--lllucasxu",
       "previewUrl": "https://raw.githubusercontent.com/lunar-landing/nanuk-resources/main/pets/diandian/idle.webp"
     }
-  ]
+  ],
+  "themes": []
 }
