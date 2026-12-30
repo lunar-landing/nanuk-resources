@@ -52,31 +52,5 @@
       "source": "https://github.com/legeling/awesome-codex-pet/tree/14a05d3e525cd5ee0fc70ada5db524829959114a/pets/diandian--lllucasxu",
       "previewUrl": "https://raw.githubusercontent.com/lunar-landing/nanuk-resources/main/pets/diandian/idle.webp"
     }
-  ],
-  "themes": [
-    {
-      "id": "arctic-meadow",
-      "name": "北境绿野",
-      "version": "1.0.5",
-      "description": "手绘动画风的北境草原、远山与夏日云层",
-      "author": "Nanuk Team",
-      "license": "CC BY-NC 4.0",
-      "minNanukVersion": "0.4.1",
-      "path": "themes/arctic-meadow",
-      "previewUrl": "https://raw.githubusercontent.com/lunar-landing/nanuk-resources/main/themes/arctic-meadow/preview.png",
-      "downloadUrl": "https://raw.githubusercontent.com/lunar-landing/nanuk-resources/main/themes/arctic-meadow/theme.json"
-    },
-    {
-      "id": "ink-paper",
-      "name": "水墨纸本",
-      "version": "1.2.4",
-      "description": "宣纸、淡墨山水与朱砂强调色",
-      "author": "Nanuk Team",
-      "license": "CC BY-NC 4.0",
-      "minNanukVersion": "0.4.1",
-      "path": "themes/ink-paper",
-      "previewUrl": "https://raw.githubusercontent.com/lunar-landing/nanuk-resources/main/themes/ink-paper/preview.png",
-      "downloadUrl": "https://raw.githubusercontent.com/lunar-landing/nanuk-resources/main/themes/ink-paper/theme.json"
-    }
   ]
 }
